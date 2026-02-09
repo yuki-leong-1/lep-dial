@@ -1,0 +1,38 @@
+{
+    "English": {
+        "phone": "+1-800-555-0101",
+        "department": "English Support"
+    },
+    "Spanish": {
+        "phone": "+1-800-555-0102",
+        "department": "Soporte en Español"
+    },
+    "Chinese": {
+        "phone": "+1-800-555-0103",
+        "department": "中文客服"
+    },
+    "French": {
+        "phone": "+1-800-555-0104",
+        "department": "Support Français"
+    },
+    "German": {
+        "phone": "+1-800-555-0105",
+        "department": "Deutscher Support"
+    },
+    "Japanese": {
+        "phone": "+1-800-555-0106",
+        "department": "日本語サポート"
+    },
+    "Korean": {
+        "phone": "+1-800-555-0107",
+        "department": "한국어 지원"
+    },
+    "Portuguese": {
+        "phone": "+1-800-555-0108",
+        "department": "Suporte em Português"
+    },
+    "default": {
+        "phone": "+1-800-555-0100",
+        "department": "General Support"
+    }
+}
